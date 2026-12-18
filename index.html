@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Lila ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Música de fondo -->
+    <audio id="musica" preload="auto" loop>
+        <source src="cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- PANTALLA 1: IMAGEN DEL SOBRE + INDICACIÓN + VIDEO -->
+    <section id="pantalla-sobre" class="pantalla-sobre">
+        <!-- Video de apertura: SIN atributo loop -->
+        <video id="video-transicion" class="video-transicion" playsinline muted preload="auto">
+            <source src="abrir-sobre.mp4" type="video/mp4">
+        </video>
+
+        <!-- Botón sobre el sello dorado -->
+        <button id="btn-abrir" type="button" class="boton-sello" aria-label="Abrir carta"></button>
+
+        <!-- Indicación que desaparece al tocar -->
+        <p id="indicacion" class="indicacion">Toca el sello para abrir</p>
+    </section>
+
+    <!-- PANTALLA 2: MENSAJE Y COLLAGE -->
+    <main id="contenido-carta" class="contenido-carta">
+        <button id="btn-musica" type="button" class="btn-flotante" aria-label="Música">🔊</button>
+
+        <div class="contenedor-imagenes">
+            <img src="mensaje.png" alt="Mensaje" class="imagen-card">
+            <img src="collage.png" alt="Collage" class="imagen-card">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
